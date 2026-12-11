@@ -64,7 +64,7 @@ git push -u origin main
 
 1. vercel.com → **Add New… → Project** → імпортувати репозиторій.
 2. **Framework Preset:** Other. **Root Directory:** `./`.
-3. Решту налаштувань Vercel візьме з `vercel.json` (Build Command `npm run check`, без Output Directory —
+3. Решту налаштувань Vercel візьме з `vercel.json` (Build Command `npm run check`, Output Directory `.` —
    публікується корінь). Натисніть **Deploy**.
 
 Далі кожен `git push` у `main` оновлює production, а пуш у інші гілки створює preview-адресу.
